@@ -159,3 +159,18 @@ dotnet build TinnosukeGameLib.slnx -v minimal
 
 もし `dotnet` が PATH にない場合は、Windows 側の `dotnet.exe` を直接使ってください。
 Unity 側のスクリプト変更は、エディタの再コンパイル完了を待ってから確認してください。
+
+## コード量（LOC）
+
+2026-11-30時点の既定ブランチを対象に、Git管理下のソースファイルを `cloc 1.98` で集計しました。空行・コメント行、Markdown、設定・データ、UnityのScene/Prefab/Asset/`.meta`、バイナリは除外しています。`.shader` はShaderLabとしてHLSL構文解析器で計測しています。生成されたC#ソースは集計に含みます。
+
+| 言語 | コード行数 |
+| --- | ---: |
+| C# | 355,345 |
+| HLSL | 5,896 |
+| ShaderLab | 3,907 |
+| PowerShell | 594 |
+| PHP | 247 |
+| Bourne Shell | 92 |
+
+※LOCはコード行数であり、処理ステップ数と一致するものではありません。
